@@ -1,0 +1,1 @@
+const CONFIG={"APP_URL":"https://www.youtube.com/watch?v=W4Bv3SJffXo&t=1s","API_URL":"https://www.youtube.com/watch?v=W4Bv3SJffXo&t=1s","API_DEPTH":15,"RATE_LIMIT_OVERLAY":true};globalThis._cfg=CONFIG;

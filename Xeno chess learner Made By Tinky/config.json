@@ -1,0 +1,7 @@
+{
+  "APP_URL": "https://chesshelper.ai",
+  "API_URL": "https://chesshelper.ai/api/analyze",
+  "API_DEPTH": 15,
+  "API_MIN_DEPTH": 5,
+  "RATE_LIMIT_OVERLAY": true
+}
